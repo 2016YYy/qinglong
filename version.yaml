@@ -1,8 +1,9 @@
-version: 2.25.0-rc.3
-changeLogLink: https://github.com/whyour/qinglong/blob/develop/docs/releases/2.25.0-rc.3.md
-publishTime: '2026-11-21 19:00:16'
+version: 2.25.0-rc.4
+changeLogLink: https://github.com/whyour/qinglong/blob/develop/docs/releases/2.25.0-rc.4.md
+publishTime: '2026-12-06 20:38:45'
 changeLog: |
-  1. 补齐 OpenAPI 可执行配置、脚本写入、趋势查询和 Perl 环境变量的安全边界。
-  2. 修复 HTTP 工作进程异常退出后的任务日志保留，完善正常退出与失败任务的日志记录。
-  3. 优化版本信息展示与脚本、配置编辑器的自动换行控件。
-  4. 修复 Node 24 开发模式冷启动，以及 Node、Alpine 带版本依赖卸载。
+  1. 支持 Server酱 Max SendKey 路由与 Opush 通知，完善无效密钥校验。
+  2. 更新归档与相关安全依赖，校验恶意 PAX、路径、符号链接及超大归档条目。
+  3. 优化任务启动、全局并发预算、运行回执、HTTP 认证和日志读取开销。
+  4. 完善任务详情、配置和脚本编辑器的自动换行、移动端控件与未保存内容保留。
+  5. 修复带引号脚本路径、任务导航边界及 QL 客户端连接环境变量兼容性。
